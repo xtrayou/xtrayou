@@ -93,7 +93,7 @@ My experience spans web application development, database management, interface 
 
 ---
 
-## `04` / GITHUB TELEMETRY
+## `03` / GITHUB TELEMETRY
 
 <div align="center">
 
@@ -128,7 +128,7 @@ My experience spans web application development, database management, interface 
 
 ---
 
-## `05` / CONTRIBUTION MATRIX
+## `04` / CONTRIBUTION MATRIX
 
 <div align="center">
 
@@ -146,7 +146,7 @@ My experience spans web application development, database management, interface 
 
 ---
 
-## `06` / SNAKE.exe — LIVE CONTRIBUTION ANIMATION
+## `05` / SNAKE.exe — LIVE CONTRIBUTION ANIMATION
 
 <div align="center">
 
@@ -158,7 +158,7 @@ My experience spans web application development, database management, interface 
 
 ---
 
-## `07` / DEVELOPER CONSOLE
+## `06` / DEVELOPER CONSOLE
 
 ```bash
 silmi@xtrayou:~$ cat mission.txt
